@@ -1,3 +1,3 @@
 title: "房间大小修改（Modify the room size）"
-description: "关于模组的一些描述"
-staticID: "room size edit" 
+description: "自定义调整《缺氧》中所有房间类型的大小限制，包括最大空间和最小空间，支持游戏内配置。"
+staticID: "room size edit"
